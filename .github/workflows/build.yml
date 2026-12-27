@@ -1,0 +1,16 @@
+name: build
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet build EasyAmmoNames.csproj -c Release -o out/SPT_Runtime/user/mods/EasyAmmoNames
+      - run: cp -r config LICENSE out/SPT_Runtime/user/mods/EasyAmmoNames/ && cd out/SPT_Runtime/user/mods/EasyAmmoNames && find . -name '*.dll' ! -name 'EasyAmmoNames.dll' -delete && ls -R
+      - uses: actions/upload-artifact@v4
+        with:
+          name: EasyAmmoNames-5.0
+          path: out
