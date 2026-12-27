@@ -1,2 +1,5 @@
-# EasyAmmoNames-SPT5.0
-я ебаны вайпкодердер оставлю пабликом бо уверен не я один ебал разбирать 885 881 81  ну хуйня это всё я хочу чет попроще, а ещё было-бы славно что-бы сразу заработало
+# EasyAmmoNames
+
+A locales mod that renames ammunition
+
+https://forge.sp-tarkov.com/mod/1262/easy-ammo-names
